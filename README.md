@@ -8,7 +8,7 @@
 
 
 ## Proje Konusu
-Bu projede, tek yazmaçlı işlemcinin(CPU) içindeki mantıksal işlemleri nasıl yaptığı ve makine döngüsünü **FETCH-DECODE-EXECUTE** simüle eden bir Python uygulaması geliştirdim.
+Bu projede, tek yazmaçlı işlemcinin(CPU) içindeki mantıksal işlemleri nasıl yaptığını ve makine döngüsünü **FETCH-DECODE-EXECUTE** simüle eden bir Python uygulaması geliştirdim.
 
 
 ## Kurulum ve Çalıştırma
