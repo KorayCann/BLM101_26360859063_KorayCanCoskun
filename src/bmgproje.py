@@ -23,7 +23,7 @@ def cpu_calistir(mem):  #Islemlerimizin yapilip yazdirilacagi fonksiyon.
         
         
         parcalar = ir.split() #split bir liste olusturur ve o listeye parcalanmis ayri ayri stringleri yerlestirir.
-        islem = parcalar[0]  #DECODE: Benden gelen komutun ne istedigini  bu sayiyla ne yapacagini kontrol eden kisim.
+        islem = parcalar[0]  #DECODE: Split ile beraber karmaşık veriyi daha anlaşılabilir verilere böler.
 
         if islem == "ADD":
             acc += int(parcalar[1]) #parcalar stringi splitledigimiz icin hala bir string sayiliyorlar o yuzden sayilari int'e donusturduk.
